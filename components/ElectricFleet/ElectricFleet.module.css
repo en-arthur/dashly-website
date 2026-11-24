@@ -1,0 +1,46 @@
+.section {
+  background: var(--surface-inverse);
+  padding-block: var(--sp-16);
+}
+
+@media (min-width: 768px) {
+  .section { padding-block: var(--sp-24); }
+}
+
+.inner {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--sp-12);
+}
+
+@media (min-width: 768px) {
+  .inner {
+    grid-template-columns: 1fr 1fr;
+    gap: var(--sp-16);
+    align-items: center;
+  }
+}
+
+.cards {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-4);
+}
+
+.featureCard {
+  border: 1px solid var(--gray-800);
+  border-radius: var(--radius-lg);
+  padding: var(--sp-6);
+  background: var(--gray-900);
+}
+
+.featureIcon {
+  width: 44px;
+  height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--gray-800);
+  border-radius: var(--radius-sm);
+  color: var(--text-on-dark);
+}

@@ -1,0 +1,15 @@
+.wrap {
+  width: 100%;
+  max-width: 280px;
+  margin-inline: auto;
+}
+
+@media (min-width: 768px) {
+  .wrap { max-width: 320px; }
+}
+
+.phone {
+  width: 100%;
+  height: auto;
+  filter: drop-shadow(0 24px 48px rgba(9,9,11,0.12));
+}

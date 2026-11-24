@@ -1,0 +1,31 @@
+.section {
+  background: var(--surface-inverse);
+  padding-block: var(--sp-16);
+}
+
+@media (min-width: 768px) {
+  .section { padding-block: var(--sp-24); }
+}
+
+.inner {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--sp-12);
+  align-items: center;
+}
+
+@media (min-width: 768px) {
+  .inner {
+    grid-template-columns: 1fr 1fr;
+    gap: var(--sp-16);
+  }
+}
+
+.text {}
+
+.formWrap {
+  background: var(--gray-900);
+  border: 1px solid var(--gray-800);
+  border-radius: var(--radius-lg);
+  padding: var(--sp-6);
+}

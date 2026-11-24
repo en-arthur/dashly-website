@@ -1,0 +1,68 @@
+import styles from './ElectricFleet.module.css';
+
+export default function ElectricFleet() {
+  return (
+    <section className={styles.section} aria-labelledby="fleet-heading">
+      <div className="container">
+        <div className={styles.inner}>
+          <div className={styles.text}>
+            <span className="chip" style={{ background: 'var(--gray-800)', color: 'var(--text-on-dark)' }}>
+              Our fleet
+            </span>
+            <h2 id="fleet-heading" className="heading-lg" style={{ marginTop: 'var(--sp-6)', color: 'var(--text-on-dark)' }}>
+              Electric bikes.<br />Employed riders.
+            </h2>
+            <p className="body" style={{ color: 'var(--text-on-dark-secondary)', marginTop: 'var(--sp-4)', maxWidth: '480px' }}>
+              Every Dashly rider is employed — not a freelancer. They ride electric bikes, so
+              deliveries are quieter and more consistent in city traffic.
+            </p>
+            <p className="body" style={{ color: 'var(--text-on-dark-secondary)', marginTop: 'var(--sp-4)', maxWidth: '480px' }}>
+              Riders are trained, ID-verified and tracked throughout each delivery.
+              You know who is carrying your parcel.
+            </p>
+          </div>
+
+          <div className={styles.cards}>
+            <div className={styles.featureCard}>
+              <div className={styles.featureIcon} aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                  <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/>
+                </svg>
+              </div>
+              <p className="label" style={{ color: 'var(--text-on-dark)', marginTop: 'var(--sp-3)' }}>Electric bikes</p>
+              <p className="caption" style={{ color: 'var(--text-on-dark-secondary)', marginTop: 'var(--sp-1)' }}>
+                Quieter, cleaner, easier to manoeuvre in traffic.
+              </p>
+            </div>
+
+            <div className={styles.featureCard}>
+              <div className={styles.featureIcon} aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                  <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                  <circle cx="9" cy="7" r="4"/>
+                  <polyline points="16 11 18 13 22 9"/>
+                </svg>
+              </div>
+              <p className="label" style={{ color: 'var(--text-on-dark)', marginTop: 'var(--sp-3)' }}>Employed riders</p>
+              <p className="caption" style={{ color: 'var(--text-on-dark-secondary)', marginTop: 'var(--sp-1)' }}>
+                Trained, ID-verified, and accountable on every delivery.
+              </p>
+            </div>
+
+            <div className={styles.featureCard}>
+              <div className={styles.featureIcon} aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                </svg>
+              </div>
+              <p className="label" style={{ color: 'var(--text-on-dark)', marginTop: 'var(--sp-3)' }}>Insured parcels</p>
+              <p className="caption" style={{ color: 'var(--text-on-dark-secondary)', marginTop: 'var(--sp-1)' }}>
+                Every order is covered against loss or damage in transit.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+}
