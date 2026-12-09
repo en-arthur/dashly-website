@@ -45,6 +45,7 @@ export default function Navbar() {
           <nav className={styles.nav} aria-label="Primary navigation">
             <a href="#how-it-works" className={styles.navLink}>How it works</a>
             <a href="#business" className={styles.navLink}>Business</a>
+            <a href="#developers" className={styles.navLink}>Developers</a>
             <a href="#faq" className={styles.navLink}>FAQ</a>
           </nav>
 
@@ -74,6 +75,7 @@ export default function Navbar() {
             <nav className={styles.mobileNav} aria-label="Mobile navigation">
               <a href="#how-it-works" className={styles.mobileNavLink} onClick={closeMenu}>How it works</a>
               <a href="#business" className={styles.mobileNavLink} onClick={closeMenu}>Business</a>
+              <a href="#developers" className={styles.mobileNavLink} onClick={closeMenu}>Developers</a>
               <a href="#faq" className={styles.mobileNavLink} onClick={closeMenu}>FAQ</a>
               <button
                 className={`btn btn-primary ${styles.mobileCta}`}

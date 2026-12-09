@@ -19,6 +19,7 @@ export default function Footer() {
             <p className={styles.linkGroupTitle}>Company</p>
             <a href="#how-it-works" className={styles.link}>How it works</a>
             <a href="#business" className={styles.link}>For businesses</a>
+            <a href="#developers" className={styles.link}>Developers</a>
             <a href="#faq" className={styles.link}>FAQ</a>
             <a href="#coverage" className={styles.link}>Coverage</a>
           </div>

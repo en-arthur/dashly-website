@@ -5,6 +5,7 @@ import HowItWorks from '../components/HowItWorks/HowItWorks';
 import FeaturesGrid from '../components/FeaturesGrid/FeaturesGrid';
 import ElectricFleet from '../components/ElectricFleet/ElectricFleet';
 import ForBusinesses from '../components/ForBusinesses/ForBusinesses';
+import Developers from '../components/Developers/Developers';
 import Coverage from '../components/Coverage/Coverage';
 import FAQ from '../components/FAQ/FAQ';
 import FinalCTA from '../components/FinalCTA/FinalCTA';
@@ -21,6 +22,7 @@ export default function Home() {
         <FeaturesGrid />
         <ElectricFleet />
         <ForBusinesses />
+        <Developers />
         <Coverage id="coverage" />
         <FAQ />
         <FinalCTA />

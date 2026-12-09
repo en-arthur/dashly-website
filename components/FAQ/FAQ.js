@@ -26,24 +26,35 @@ const faqs = [
   },
 ];
 
-function FAQItem({ faq, isOpen, onToggle }) {
+function FAQItem({ id, faq, isOpen, onToggle }) {
+  const answerId = `faq-answer-${id}`;
+  const buttonId = `faq-question-${id}`;
+
   return (
-    <div className={styles.item}>
+    <div className={`${styles.item} ${isOpen ? styles.itemOpen : ''}`}>
       <button
+        id={buttonId}
+        type="button"
         className={styles.question}
         onClick={onToggle}
         aria-expanded={isOpen}
+        aria-controls={answerId}
       >
-        <span className="label">{faq.q}</span>
+        <span className={styles.questionText}>{faq.q}</span>
         <span className={`${styles.chevron} ${isOpen ? styles.chevronOpen : ''}`} aria-hidden="true">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-            <polyline points="6 9 12 15 18 9"/>
+            <polyline points="6 9 12 15 18 9" />
           </svg>
         </span>
       </button>
       {isOpen && (
-        <div className={styles.answer}>
-          <p className="body" style={{ color: 'var(--text-secondary)' }}>{faq.a}</p>
+        <div
+          id={answerId}
+          role="region"
+          aria-labelledby={buttonId}
+          className={styles.answer}
+        >
+          <p className={styles.answerText}>{faq.a}</p>
         </div>
       )}
     </div>
@@ -51,27 +62,43 @@ function FAQItem({ faq, isOpen, onToggle }) {
 }
 
 export default function FAQ() {
-  const [openIndex, setOpenIndex] = useState(null);
+  const [openIndex, setOpenIndex] = useState(0);
 
   return (
     <section id="faq" className="section" aria-labelledby="faq-heading">
       <div className="container">
-        <div className={styles.head}>
-          <span className="chip chip-neutral">FAQ</span>
-          <h2 id="faq-heading" className="heading-lg" style={{ marginTop: 'var(--sp-4)' }}>
-            Common questions
-          </h2>
-        </div>
+        <div className={styles.inner}>
+          <div className={styles.head}>
+            <span className="chip chip-neutral">FAQ</span>
+            <h2 id="faq-heading" className={`heading-lg ${styles.heading}`}>
+              Common questions
+            </h2>
+            <p className={`body ${styles.sub}`}>
+              Everything you need to know about pricing, payments, and deliveries with Dashly.
+            </p>
+            <div className={styles.contactCard}>
+              <p className={styles.contactTitle}>Still have a question?</p>
+              <p className={styles.contactDesc}>
+                Reach out to our team before launch at{' '}
+                <a href="mailto:hello@dashly.com.gh" className={styles.contactLink}>
+                  hello@dashly.com.gh
+                </a>
+                .
+              </p>
+            </div>
+          </div>
 
-        <div className={styles.list} role="list">
-          {faqs.map((faq, i) => (
-            <FAQItem
-              key={i}
-              faq={faq}
-              isOpen={openIndex === i}
-              onToggle={() => setOpenIndex(openIndex === i ? null : i)}
-            />
-          ))}
+          <div className={styles.list}>
+            {faqs.map((faq, i) => (
+              <FAQItem
+                key={faq.q}
+                id={i}
+                faq={faq}
+                isOpen={openIndex === i}
+                onToggle={() => setOpenIndex(openIndex === i ? null : i)}
+              />
+            ))}
+          </div>
         </div>
       </div>
     </section>

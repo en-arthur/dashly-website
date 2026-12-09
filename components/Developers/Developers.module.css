@@ -1,0 +1,180 @@
+.section {
+  border-top: 1px solid var(--border-default);
+}
+
+.inner {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--sp-12);
+  align-items: center;
+}
+
+@media (min-width: 960px) {
+  .inner {
+    grid-template-columns: 5fr 6fr;
+    gap: var(--sp-16);
+  }
+}
+
+.text {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.heading {
+  margin-top: var(--sp-4);
+}
+
+.lead {
+  margin-top: var(--sp-4);
+  color: var(--text-secondary);
+  max-width: 460px;
+}
+
+.capList {
+  margin-top: var(--sp-8);
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-5);
+  width: 100%;
+  max-width: 460px;
+}
+
+.capItem {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--sp-3);
+}
+
+.capIcon {
+  width: 36px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  border-radius: var(--radius-sm);
+  background: var(--surface-muted);
+  color: var(--text-primary);
+  margin-top: 2px;
+}
+
+.capTitle {
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.35;
+  color: var(--text-primary);
+}
+
+.capDesc {
+  margin-top: 2px;
+  font-size: 14px;
+  line-height: 1.5;
+  color: var(--text-secondary);
+}
+
+.actions {
+  margin-top: var(--sp-8);
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-3);
+}
+
+/* Dark API code panel */
+.codePanel {
+  background: var(--surface-inverse);
+  color: var(--text-on-dark);
+  border: 1px solid var(--gray-800);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  min-width: 0;
+  box-shadow: 0 20px 44px rgba(9, 9, 11, 0.12);
+}
+
+.codeTopbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--sp-3);
+  padding: var(--sp-3) var(--sp-4);
+  background: var(--gray-900);
+  border-bottom: 1px solid var(--gray-800);
+}
+
+.tabs {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-1);
+  overflow-x: auto;
+}
+
+.tab {
+  padding: 6px 12px;
+  border-radius: var(--radius-sm);
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--text-on-dark-secondary);
+  white-space: nowrap;
+  transition: background 0.15s ease, color 0.15s ease;
+}
+
+.tab:hover {
+  color: var(--text-on-dark);
+}
+
+.tabActive {
+  background: var(--gray-800);
+  color: var(--text-on-dark);
+}
+
+.copyBtn {
+  padding: 5px 10px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--gray-700);
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--text-on-dark-secondary);
+  flex-shrink: 0;
+  transition: border-color 0.15s ease, color 0.15s ease;
+}
+
+.copyBtn:hover {
+  border-color: var(--gray-500);
+  color: var(--text-on-dark);
+}
+
+.endpointBar {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-2);
+  padding: var(--sp-3) var(--sp-5);
+  border-bottom: 1px solid var(--gray-800);
+  background: rgba(255, 255, 255, 0.02);
+}
+
+.methodBadge {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  padding: 2px 7px;
+  border-radius: 4px;
+  background: var(--gray-800);
+  color: var(--text-on-dark);
+}
+
+.endpointText {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 12px;
+  color: var(--text-on-dark-secondary);
+}
+
+.pre {
+  margin: 0;
+  padding: var(--sp-5);
+  overflow-x: auto;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 13px;
+  line-height: 1.65;
+  color: #E4E4E7;
+}

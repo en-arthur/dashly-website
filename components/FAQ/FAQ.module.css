@@ -1,22 +1,90 @@
+.inner {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--sp-12);
+  align-items: start;
+}
+
+@media (min-width: 900px) {
+  .inner {
+    grid-template-columns: 5fr 7fr;
+    gap: var(--sp-16);
+  }
+}
+
 .head {
-  margin-bottom: var(--sp-8);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+@media (min-width: 900px) {
+  .head {
+    position: sticky;
+    top: 88px;
+  }
+}
+
+.heading {
+  margin-top: var(--sp-4);
+}
+
+.sub {
+  margin-top: var(--sp-3);
+  color: var(--text-secondary);
+  max-width: 380px;
+}
+
+.contactCard {
+  margin-top: var(--sp-6);
+  padding: var(--sp-4) var(--sp-5);
+  border-radius: var(--radius-md);
+  background: var(--surface-subtle);
+  border: 1px solid var(--border-default);
+  max-width: 380px;
+  width: 100%;
+}
+
+.contactTitle {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.contactDesc {
+  margin-top: var(--sp-1);
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--text-secondary);
+}
+
+.contactLink {
+  color: var(--text-primary);
+  font-weight: 500;
+  text-decoration: underline;
+  text-underline-offset: 3px;
 }
 
 .list {
-  max-width: 720px;
   display: flex;
   flex-direction: column;
   border: 1px solid var(--border-default);
   border-radius: var(--radius-lg);
+  background: var(--canvas);
   overflow: hidden;
 }
 
 .item {
   border-bottom: 1px solid var(--border-default);
+  transition: background 0.15s ease;
 }
 
 .item:last-child {
   border-bottom: none;
+}
+
+.itemOpen {
+  background: var(--surface-subtle);
 }
 
 .question {
@@ -27,25 +95,46 @@
   gap: var(--sp-4);
   padding: var(--sp-5) var(--sp-6);
   text-align: left;
-  background: var(--canvas);
-  transition: background 0.15s;
+  transition: background 0.15s ease;
 }
 
 .question:hover {
   background: var(--surface-subtle);
 }
 
+.questionText {
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.45;
+  color: var(--text-primary);
+}
+
 .chevron {
+  width: 28px;
+  height: 28px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius-full);
+  background: var(--surface-muted);
   color: var(--text-secondary);
   flex-shrink: 0;
-  transition: transform 0.2s;
+  transition: transform 0.2s ease, background 0.15s ease, color 0.15s ease;
 }
 
 .chevronOpen {
   transform: rotate(180deg);
+  background: var(--surface-inverse);
+  color: var(--text-on-dark);
 }
 
 .answer {
   padding: 0 var(--sp-6) var(--sp-5);
-  background: var(--canvas);
+}
+
+.answerText {
+  font-size: 15px;
+  line-height: 1.65;
+  color: var(--text-secondary);
+  max-width: 620px;
 }

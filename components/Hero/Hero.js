@@ -10,7 +10,6 @@ export default function Hero() {
         <div className={styles.text}>
           <div className={styles.badge}>
             <span className="chip chip-active">Now taking signups</span>
-            <span className="chip chip-neutral">Sekondi-Takoradi</span>
           </div>
 
           <h1 id="hero-headline" className={`display ${styles.headline}`}>
@@ -18,7 +17,7 @@ export default function Hero() {
           </h1>
 
           <p className={`body ${styles.sub}`} style={{ color: 'var(--text-secondary)' }}>
-            Dashly delivers parcels, packages and food across Sekondi-Takoradi.
+            Dashly delivers parcels, packages and food fast and reliably.
             Book in seconds, pay with MoMo or cash, track your rider live.
             We&rsquo;re not live yet — be first to know when we are.
           </p>
