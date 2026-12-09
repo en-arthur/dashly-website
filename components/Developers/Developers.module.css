@@ -110,13 +110,14 @@
 }
 
 .tab {
+  position: relative;
   padding: 6px 12px;
   border-radius: var(--radius-sm);
   font-size: 12px;
   font-weight: 500;
   color: var(--text-on-dark-secondary);
   white-space: nowrap;
-  transition: background 0.15s ease, color 0.15s ease;
+  transition: color 0.15s ease;
 }
 
 .tab:hover {
@@ -124,8 +125,20 @@
 }
 
 .tabActive {
-  background: var(--gray-800);
   color: var(--text-on-dark);
+}
+
+.tabPill {
+  position: absolute;
+  inset: 0;
+  border-radius: var(--radius-sm);
+  background: var(--gray-800);
+  z-index: 0;
+}
+
+.tabLabel {
+  position: relative;
+  z-index: 1;
 }
 
 .copyBtn {

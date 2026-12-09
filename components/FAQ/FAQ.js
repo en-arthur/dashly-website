@@ -1,7 +1,9 @@
 'use client';
 
 import { useState } from 'react';
+import { AnimatePresence, motion } from 'framer-motion';
 import styles from './FAQ.module.css';
+import { EASE_OUT, FadeUp } from '../Motion/MotionPrimitives';
 
 const faqs = [
   {
@@ -47,16 +49,23 @@ function FAQItem({ id, faq, isOpen, onToggle }) {
           </svg>
         </span>
       </button>
-      {isOpen && (
-        <div
-          id={answerId}
-          role="region"
-          aria-labelledby={buttonId}
-          className={styles.answer}
-        >
-          <p className={styles.answerText}>{faq.a}</p>
-        </div>
-      )}
+      <AnimatePresence initial={false}>
+        {isOpen && (
+          <motion.div
+            id={answerId}
+            role="region"
+            aria-labelledby={buttonId}
+            className={styles.answer}
+            initial={{ height: 0, opacity: 0 }}
+            animate={{ height: 'auto', opacity: 1 }}
+            exit={{ height: 0, opacity: 0 }}
+            transition={{ duration: 0.24, ease: EASE_OUT }}
+            style={{ overflow: 'hidden' }}
+          >
+            <p className={styles.answerText}>{faq.a}</p>
+          </motion.div>
+        )}
+      </AnimatePresence>
     </div>
   );
 }
@@ -68,7 +77,7 @@ export default function FAQ() {
     <section id="faq" className="section" aria-labelledby="faq-heading">
       <div className="container">
         <div className={styles.inner}>
-          <div className={styles.head}>
+          <FadeUp className={styles.head}>
             <span className="chip chip-neutral">FAQ</span>
             <h2 id="faq-heading" className={`heading-lg ${styles.heading}`}>
               Common questions
@@ -86,9 +95,9 @@ export default function FAQ() {
                 .
               </p>
             </div>
-          </div>
+          </FadeUp>
 
-          <div className={styles.list}>
+          <FadeUp className={styles.list} delay={0.08}>
             {faqs.map((faq, i) => (
               <FAQItem
                 key={faq.q}
@@ -98,7 +107,7 @@ export default function FAQ() {
                 onToggle={() => setOpenIndex(openIndex === i ? null : i)}
               />
             ))}
-          </div>
+          </FadeUp>
         </div>
       </div>
     </section>

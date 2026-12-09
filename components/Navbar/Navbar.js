@@ -1,8 +1,10 @@
 'use client';
 
 import { useState, useEffect } from 'react';
+import { AnimatePresence, motion } from 'framer-motion';
 import styles from './Navbar.module.css';
 import WaitlistModal from '../WaitlistModal/WaitlistModal';
+import { EASE_OUT } from '../Motion/MotionPrimitives';
 
 const MenuIcon = () => (
   <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
@@ -70,22 +72,34 @@ export default function Navbar() {
         </div>
 
         {/* Mobile menu */}
-        {menuOpen && (
-          <div id="mobile-menu" className={styles.mobileMenu} role="dialog" aria-label="Navigation menu">
-            <nav className={styles.mobileNav} aria-label="Mobile navigation">
-              <a href="#how-it-works" className={styles.mobileNavLink} onClick={closeMenu}>How it works</a>
-              <a href="#business" className={styles.mobileNavLink} onClick={closeMenu}>Business</a>
-              <a href="#developers" className={styles.mobileNavLink} onClick={closeMenu}>Developers</a>
-              <a href="#faq" className={styles.mobileNavLink} onClick={closeMenu}>FAQ</a>
-              <button
-                className={`btn btn-primary ${styles.mobileCta}`}
-                onClick={() => { closeMenu(); setModalOpen(true); }}
-              >
-                Join the waitlist
-              </button>
-            </nav>
-          </div>
-        )}
+        <AnimatePresence>
+          {menuOpen && (
+            <motion.div
+              id="mobile-menu"
+              className={styles.mobileMenu}
+              role="dialog"
+              aria-label="Navigation menu"
+              initial={{ opacity: 0, height: 0 }}
+              animate={{ opacity: 1, height: 'auto' }}
+              exit={{ opacity: 0, height: 0 }}
+              transition={{ duration: 0.22, ease: EASE_OUT }}
+              style={{ overflow: 'hidden' }}
+            >
+              <nav className={styles.mobileNav} aria-label="Mobile navigation">
+                <a href="#how-it-works" className={styles.mobileNavLink} onClick={closeMenu}>How it works</a>
+                <a href="#business" className={styles.mobileNavLink} onClick={closeMenu}>Business</a>
+                <a href="#developers" className={styles.mobileNavLink} onClick={closeMenu}>Developers</a>
+                <a href="#faq" className={styles.mobileNavLink} onClick={closeMenu}>FAQ</a>
+                <button
+                  className={`btn btn-primary ${styles.mobileCta}`}
+                  onClick={() => { closeMenu(); setModalOpen(true); }}
+                >
+                  Join the waitlist
+                </button>
+              </nav>
+            </motion.div>
+          )}
+        </AnimatePresence>
       </header>
 
       <WaitlistModal isOpen={modalOpen} onClose={() => setModalOpen(false)} />

@@ -1,9 +1,16 @@
+'use client';
+
+import { motion } from 'framer-motion';
 import styles from './PhoneMockup.module.css';
 
 /* SVG phone mockup showing a live-tracking screen */
 export default function PhoneMockup() {
   return (
-    <div className={styles.wrap}>
+    <motion.div
+      className={styles.wrap}
+      animate={{ y: [0, -6, 0] }}
+      transition={{ duration: 5, repeat: Infinity, ease: 'easeInOut' }}
+    >
       <svg
         viewBox="0 0 320 620"
         className={styles.phone}
@@ -60,6 +67,15 @@ export default function PhoneMockup() {
         <line x1="160" y1="167" x2="160" y2="175" stroke="#09090B" strokeWidth="2" />
 
         {/* Rider dot */}
+        <motion.circle
+          cx="80"
+          cy="315"
+          r="14"
+          fill="rgba(9, 9, 11, 0.12)"
+          animate={{ scale: [1, 1.45, 1], opacity: [0.55, 0, 0.55] }}
+          transition={{ duration: 2.4, repeat: Infinity, ease: 'easeInOut' }}
+          style={{ transformOrigin: '80px 315px' }}
+        />
         <circle cx="80" cy="315" r="14" fill="#FFFFFF" stroke="#09090B" strokeWidth="2" />
         <circle cx="80" cy="315" r="6" fill="#09090B" />
         {/* Direction arrow */}
@@ -101,6 +117,6 @@ export default function PhoneMockup() {
         <rect x="0" y="264" width="3" height="60" rx="1.5" fill="#3F3F46" />
         <rect x="317" y="200" width="3" height="80" rx="1.5" fill="#3F3F46" />
       </svg>
-    </div>
+    </motion.div>
   );
 }

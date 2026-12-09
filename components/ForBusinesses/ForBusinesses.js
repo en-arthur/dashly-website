@@ -1,4 +1,7 @@
+'use client';
+
 import styles from './ForBusinesses.module.css';
+import { FadeUp, StaggerItem, StaggerList } from '../Motion/MotionPrimitives';
 
 const useCases = [
   {
@@ -54,7 +57,7 @@ export default function ForBusinesses() {
     <section id="business" className="section" aria-labelledby="business-heading">
       <div className="container">
         <div className={styles.inner}>
-          <div className={styles.text}>
+          <FadeUp className={styles.text}>
             <span className="chip chip-neutral">For businesses</span>
             <h2 id="business-heading" className={`heading-lg ${styles.heading}`}>
               You send a lot.<br />We make that easier.
@@ -83,19 +86,19 @@ export default function ForBusinesses() {
                 <span className={styles.highlightLabel}>Flexible settlement</span>
               </div>
             </div>
-          </div>
+          </FadeUp>
 
-          <div className={styles.useCaseGrid} role="list">
+          <StaggerList className={styles.useCaseGrid} role="list" stagger={0.08}>
             {useCases.map((u) => (
-              <article key={u.title} className={styles.useCase} role="listitem">
+              <StaggerItem key={u.title} className={styles.useCase} role="listitem" hoverY={-3}>
                 <div className={styles.cardIcon} aria-hidden="true">
                   {u.icon}
                 </div>
                 <h3 className={`heading-sm ${styles.cardTitle}`}>{u.title}</h3>
                 <p className={styles.cardDesc}>{u.desc}</p>
-              </article>
+              </StaggerItem>
             ))}
-          </div>
+          </StaggerList>
         </div>
       </div>
     </section>

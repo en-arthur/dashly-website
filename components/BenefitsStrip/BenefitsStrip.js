@@ -1,4 +1,7 @@
+'use client';
+
 import styles from './BenefitsStrip.module.css';
+import { StaggerList, StaggerItem } from '../Motion/MotionPrimitives';
 
 const benefits = [
   {
@@ -42,17 +45,17 @@ const benefits = [
 export default function BenefitsStrip() {
   return (
     <section className={styles.section} aria-label="Key benefits">
-      <div className={`container ${styles.inner}`}>
+      <StaggerList className={`container ${styles.inner}`} stagger={0.06}>
         {benefits.map((b) => (
-          <div key={b.title} className={styles.item}>
+          <StaggerItem key={b.title} className={styles.item} y={12}>
             <div className={styles.icon} aria-hidden="true">{b.icon}</div>
             <div>
               <p className="label">{b.title}</p>
               <p className="caption" style={{ color: 'var(--text-secondary)', marginTop: '2px' }}>{b.desc}</p>
             </div>
-          </div>
+          </StaggerItem>
         ))}
-      </div>
+      </StaggerList>
     </section>
   );
 }

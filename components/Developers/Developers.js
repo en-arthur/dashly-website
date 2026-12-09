@@ -1,8 +1,10 @@
 'use client';
 
 import { useState } from 'react';
+import { AnimatePresence, motion } from 'framer-motion';
 import styles from './Developers.module.css';
 import WaitlistModal from '../WaitlistModal/WaitlistModal';
+import { EASE_OUT, FadeUp } from '../Motion/MotionPrimitives';
 
 const capabilities = [
   {
@@ -108,7 +110,7 @@ export default function Developers() {
       <section id="developers" className={`section ${styles.section}`} aria-labelledby="developers-heading">
         <div className="container">
           <div className={styles.inner}>
-            <div className={styles.text}>
+            <FadeUp className={styles.text}>
               <span className="chip chip-neutral">Developers</span>
               <h2 id="developers-heading" className={`heading-lg ${styles.heading}`}>
                 Build delivery right into your app.
@@ -148,9 +150,9 @@ export default function Developers() {
                   Talk to engineering
                 </a>
               </div>
-            </div>
+            </FadeUp>
 
-            <div className={styles.codePanel}>
+            <FadeUp className={styles.codePanel} delay={0.1}>
               <div className={styles.codeTopbar}>
                 <div className={styles.tabs} role="tablist" aria-label="API examples">
                   {codeTabs.map((tab, idx) => (
@@ -162,7 +164,14 @@ export default function Developers() {
                       className={`${styles.tab} ${activeTab === idx ? styles.tabActive : ''}`}
                       onClick={() => { setActiveTab(idx); setCopied(false); }}
                     >
-                      {tab.label}
+                      {activeTab === idx && (
+                        <motion.span
+                          layoutId="dev-tab-pill"
+                          className={styles.tabPill}
+                          transition={{ type: 'spring', stiffness: 420, damping: 32 }}
+                        />
+                      )}
+                      <span className={styles.tabLabel}>{tab.label}</span>
                     </button>
                   ))}
                 </div>
@@ -177,15 +186,25 @@ export default function Developers() {
                 </button>
               </div>
 
-              <div className={styles.endpointBar}>
-                <span className={styles.methodBadge}>{current.method}</span>
-                <code className={styles.endpointText}>{current.endpoint}</code>
-              </div>
+              <AnimatePresence mode="wait">
+                <motion.div
+                  key={current.id}
+                  initial={{ opacity: 0, y: 6 }}
+                  animate={{ opacity: 1, y: 0 }}
+                  exit={{ opacity: 0, y: -6 }}
+                  transition={{ duration: 0.18, ease: EASE_OUT }}
+                >
+                  <div className={styles.endpointBar}>
+                    <span className={styles.methodBadge}>{current.method}</span>
+                    <code className={styles.endpointText}>{current.endpoint}</code>
+                  </div>
 
-              <pre className={styles.pre}>
-                <code>{current.code}</code>
-              </pre>
-            </div>
+                  <pre className={styles.pre}>
+                    <code>{current.code}</code>
+                  </pre>
+                </motion.div>
+              </AnimatePresence>
+            </FadeUp>
           </div>
         </div>
       </section>

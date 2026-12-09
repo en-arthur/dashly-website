@@ -1,8 +1,10 @@
 'use client';
 
 import { useEffect, useRef } from 'react';
+import { AnimatePresence, motion } from 'framer-motion';
 import styles from './WaitlistModal.module.css';
 import WaitlistForm from '../WaitlistForm/WaitlistForm';
+import { EASE_OUT } from '../Motion/MotionPrimitives';
 
 const CloseIcon = () => (
   <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
@@ -31,31 +33,45 @@ export default function WaitlistModal({ isOpen, onClose }) {
     return () => window.removeEventListener('keydown', onKey);
   }, [onClose]);
 
-  if (!isOpen) return null;
-
   return (
-    <div className={styles.overlay} role="presentation" onClick={(e) => { if (e.target === e.currentTarget) onClose(); }}>
-      <div
-        className={styles.dialog}
-        role="dialog"
-        aria-modal="true"
-        aria-labelledby="modal-title"
-        ref={dialogRef}
-        tabIndex={-1}
-      >
-        <div className={styles.header}>
-          <div>
-            <p className="caption" style={{ color: 'var(--text-secondary)' }}>Coming soon to Sekondi-Takoradi</p>
-            <h2 id="modal-title" className="heading-sm" style={{ marginTop: '2px' }}>Join the waitlist</h2>
-          </div>
-          <button className={styles.closeBtn} onClick={onClose} aria-label="Close modal">
-            <CloseIcon />
-          </button>
-        </div>
-        <div className={styles.body}>
-          <WaitlistForm id="modal-waitlist" />
-        </div>
-      </div>
-    </div>
+    <AnimatePresence>
+      {isOpen && (
+        <motion.div
+          className={styles.overlay}
+          role="presentation"
+          onClick={(e) => { if (e.target === e.currentTarget) onClose(); }}
+          initial={{ opacity: 0 }}
+          animate={{ opacity: 1 }}
+          exit={{ opacity: 0 }}
+          transition={{ duration: 0.2, ease: EASE_OUT }}
+        >
+          <motion.div
+            className={styles.dialog}
+            role="dialog"
+            aria-modal="true"
+            aria-labelledby="modal-title"
+            ref={dialogRef}
+            tabIndex={-1}
+            initial={{ opacity: 0, y: 20, scale: 0.98 }}
+            animate={{ opacity: 1, y: 0, scale: 1 }}
+            exit={{ opacity: 0, y: 14, scale: 0.98 }}
+            transition={{ duration: 0.24, ease: EASE_OUT }}
+          >
+            <div className={styles.header}>
+              <div>
+                <p className="caption" style={{ color: 'var(--text-secondary)' }}>Coming soon to Sekondi-Takoradi</p>
+                <h2 id="modal-title" className="heading-sm" style={{ marginTop: '2px' }}>Join the waitlist</h2>
+              </div>
+              <button className={styles.closeBtn} onClick={onClose} aria-label="Close modal">
+                <CloseIcon />
+              </button>
+            </div>
+            <div className={styles.body}>
+              <WaitlistForm id="modal-waitlist" />
+            </div>
+          </motion.div>
+        </motion.div>
+      )}
+    </AnimatePresence>
   );
 }

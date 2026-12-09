@@ -1,4 +1,7 @@
+'use client';
+
 import styles from './FeaturesGrid.module.css';
+import { FadeUp, StaggerItem, StaggerList } from '../Motion/MotionPrimitives';
 
 const features = [
   {
@@ -65,7 +68,7 @@ export default function FeaturesGrid() {
   return (
     <section className={`section ${styles.section}`} aria-labelledby="features-heading">
       <div className="container">
-        <div className={styles.head}>
+        <FadeUp className={styles.head}>
           <span className="chip chip-neutral">What you get</span>
           <h2 id="features-heading" className="heading-lg" style={{ marginTop: 'var(--sp-4)' }}>
             Built to be reliable
@@ -73,17 +76,17 @@ export default function FeaturesGrid() {
           <p className="body" style={{ color: 'var(--text-secondary)', marginTop: 'var(--sp-3)', maxWidth: '480px' }}>
             Every feature is there to solve a real problem — not just to look good.
           </p>
-        </div>
+        </FadeUp>
 
-        <div className={styles.grid} role="list">
+        <StaggerList className={styles.grid} role="list" stagger={0.07}>
           {features.map((f) => (
-            <article key={f.title} className={`card ${styles.card}`} role="listitem">
+            <StaggerItem key={f.title} className={`card ${styles.card}`} role="listitem" hoverY={-3}>
               <div className={styles.cardIcon} aria-hidden="true">{f.icon}</div>
               <h3 className="heading-sm" style={{ marginTop: 'var(--sp-4)' }}>{f.title}</h3>
               <p className="body" style={{ color: 'var(--text-secondary)', marginTop: 'var(--sp-2)' }}>{f.desc}</p>
-            </article>
+            </StaggerItem>
           ))}
-        </div>
+        </StaggerList>
       </div>
     </section>
   );

@@ -1,4 +1,8 @@
+'use client';
+
+import { motion } from 'framer-motion';
 import styles from './HowItWorks.module.css';
+import { EASE_OUT, FadeUp, VIEWPORT_ONCE } from '../Motion/MotionPrimitives';
 
 const steps = [
   {
@@ -41,7 +45,7 @@ export default function HowItWorks() {
   return (
     <section id="how-it-works" className="section" aria-labelledby="how-heading">
       <div className="container">
-        <div className={styles.sectionHead}>
+        <FadeUp className={styles.sectionHead}>
           <span className="chip chip-neutral">Simple process</span>
           <h2 id="how-heading" className="heading-lg" style={{ marginTop: 'var(--sp-4)' }}>
             How it works
@@ -49,11 +53,28 @@ export default function HowItWorks() {
           <p className="body" style={{ color: 'var(--text-secondary)', marginTop: 'var(--sp-3)', maxWidth: '480px' }}>
             Three steps from booking to delivery — no account required for your first order.
           </p>
-        </div>
+        </FadeUp>
 
-        <ol className={styles.steps} aria-label="Delivery steps">
+        <motion.ol
+          className={styles.steps}
+          aria-label="Delivery steps"
+          initial="hidden"
+          whileInView="visible"
+          viewport={VIEWPORT_ONCE}
+          variants={{
+            hidden: {},
+            visible: { transition: { staggerChildren: 0.12 } },
+          }}
+        >
           {steps.map((step, i) => (
-            <li key={step.num} className={styles.step}>
+            <motion.li
+              key={step.num}
+              className={styles.step}
+              variants={{
+                hidden: { opacity: 0, y: 18 },
+                visible: { opacity: 1, y: 0, transition: { duration: 0.45, ease: EASE_OUT } },
+              }}
+            >
               <div className={styles.stepLeft}>
                 <div className={styles.stepNum} aria-hidden="true">{step.num}</div>
                 {i < steps.length - 1 && <div className={styles.connector} aria-hidden="true" />}
@@ -63,9 +84,9 @@ export default function HowItWorks() {
                 <h3 className="heading-sm" style={{ marginTop: 'var(--sp-3)' }}>{step.title}</h3>
                 <p className="body" style={{ color: 'var(--text-secondary)', marginTop: 'var(--sp-2)' }}>{step.desc}</p>
               </div>
-            </li>
+            </motion.li>
           ))}
-        </ol>
+        </motion.ol>
       </div>
     </section>
   );

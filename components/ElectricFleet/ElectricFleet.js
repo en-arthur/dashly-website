@@ -1,11 +1,14 @@
+'use client';
+
 import styles from './ElectricFleet.module.css';
+import { FadeUp, StaggerItem, StaggerList } from '../Motion/MotionPrimitives';
 
 export default function ElectricFleet() {
   return (
     <section className={styles.section} aria-labelledby="fleet-heading">
       <div className="container">
         <div className={styles.inner}>
-          <div className={styles.text}>
+          <FadeUp className={styles.text}>
             <span className="chip" style={{ background: 'var(--gray-800)', color: 'var(--text-on-dark)' }}>
               Our fleet
             </span>
@@ -20,10 +23,10 @@ export default function ElectricFleet() {
               Riders are trained, ID-verified and tracked throughout each delivery.
               You know who is carrying your parcel.
             </p>
-          </div>
+          </FadeUp>
 
-          <div className={styles.cards}>
-            <div className={styles.featureCard}>
+          <StaggerList className={styles.cards} stagger={0.1}>
+            <StaggerItem className={styles.featureCard} hoverY={-2}>
               <div className={styles.featureIcon} aria-hidden="true">
                 <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
                   <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/>
@@ -33,9 +36,9 @@ export default function ElectricFleet() {
               <p className="caption" style={{ color: 'var(--text-on-dark-secondary)', marginTop: 'var(--sp-1)' }}>
                 Quieter, cleaner, easier to manoeuvre in traffic.
               </p>
-            </div>
+            </StaggerItem>
 
-            <div className={styles.featureCard}>
+            <StaggerItem className={styles.featureCard} hoverY={-2}>
               <div className={styles.featureIcon} aria-hidden="true">
                 <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
                   <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
@@ -47,9 +50,9 @@ export default function ElectricFleet() {
               <p className="caption" style={{ color: 'var(--text-on-dark-secondary)', marginTop: 'var(--sp-1)' }}>
                 Trained, ID-verified, and accountable on every delivery.
               </p>
-            </div>
+            </StaggerItem>
 
-            <div className={styles.featureCard}>
+            <StaggerItem className={styles.featureCard} hoverY={-2}>
               <div className={styles.featureIcon} aria-hidden="true">
                 <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
                   <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
@@ -59,8 +62,8 @@ export default function ElectricFleet() {
               <p className="caption" style={{ color: 'var(--text-on-dark-secondary)', marginTop: 'var(--sp-1)' }}>
                 Every order is covered against loss or damage in transit.
               </p>
-            </div>
-          </div>
+            </StaggerItem>
+          </StaggerList>
         </div>
       </div>
     </section>
