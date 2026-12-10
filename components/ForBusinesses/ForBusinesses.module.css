@@ -80,19 +80,52 @@
   flex-direction: column;
   border: 1px solid var(--border-default);
   border-radius: var(--radius-lg);
-  padding: var(--sp-6);
   background: var(--canvas);
+  overflow: hidden;
   transition: border-color 0.2s ease, box-shadow 0.2s ease;
 }
 
 .useCase:hover {
   border-color: var(--gray-300);
-  box-shadow: 0 8px 24px rgba(9, 9, 11, 0.04);
+  box-shadow: 0 8px 24px rgba(9, 9, 11, 0.06);
+}
+
+.cardMedia {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  background: var(--surface-muted);
+  border-bottom: 1px solid var(--border-default);
+}
+
+.cardImg {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.35s ease;
+}
+
+.useCase:hover .cardImg {
+  transform: scale(1.03);
+}
+
+.cardBody {
+  padding: var(--sp-5);
+  display: flex;
+  flex-direction: column;
+}
+
+.cardTitleRow {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-3);
 }
 
 .cardIcon {
-  width: 40px;
-  height: 40px;
+  width: 34px;
+  height: 34px;
+  flex-shrink: 0;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -102,7 +135,6 @@
 }
 
 .cardTitle {
-  margin-top: var(--sp-4);
   font-size: 16px;
   font-weight: 600;
   line-height: 1.35;

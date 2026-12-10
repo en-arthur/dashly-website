@@ -21,6 +21,56 @@
   }
 }
 
+.photoCard {
+  position: relative;
+  margin-top: var(--sp-8);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  border: 1px solid var(--gray-800);
+  background: var(--gray-900);
+  aspect-ratio: 16 / 10;
+  max-width: 480px;
+}
+
+.photoImg {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 20%;
+  display: block;
+}
+
+.photoOverlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(9, 9, 11, 0) 45%, rgba(9, 9, 11, 0.78) 100%);
+  pointer-events: none;
+}
+
+.photoCaption {
+  position: absolute;
+  left: var(--sp-4);
+  bottom: var(--sp-3);
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 12px;
+  border-radius: var(--radius-full);
+  background: rgba(9, 9, 11, 0.78);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--text-on-dark);
+  backdrop-filter: blur(6px);
+}
+
+.photoDot {
+  width: 7px;
+  height: 7px;
+  border-radius: var(--radius-full);
+  background: var(--success);
+}
+
 .cards {
   display: flex;
   flex-direction: column;

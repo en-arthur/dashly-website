@@ -23,6 +23,20 @@ export default function ElectricFleet() {
               Riders are trained, ID-verified and tracked throughout each delivery.
               You know who is carrying your parcel.
             </p>
+
+            <div className={styles.photoCard}>
+              <img
+                src="/images/fleet-rider.jpg"
+                alt="Trained delivery rider with helmet and bike ready for dispatch"
+                className={styles.photoImg}
+                loading="lazy"
+              />
+              <div className={styles.photoOverlay} aria-hidden="true" />
+              <div className={styles.photoCaption}>
+                <span className={styles.photoDot} aria-hidden="true" />
+                <span>ID-verified riders · Electric fleet</span>
+              </div>
+            </div>
           </FadeUp>
 
           <StaggerList className={styles.cards} stagger={0.1}>

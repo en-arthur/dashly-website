@@ -9,11 +9,11 @@ const inter = Inter({
 });
 
 export const metadata = {
-  title: 'Dashly — Spot on, every time.',
+  title: 'Dashly — Same-Day & Express Delivery',
   description:
     'Dashly is a delivery service launching in Sekondi-Takoradi, Ghana. Join the waitlist to be first when we go live.',
   openGraph: {
-    title: 'Dashly — Spot on, every time.',
+    title: 'Dashly — Same-Day & Express Delivery',
     description:
       'Delivery service launching in Sekondi-Takoradi. Join the waitlist.',
     type: 'website',
