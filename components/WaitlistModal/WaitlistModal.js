@@ -58,9 +58,17 @@ export default function WaitlistModal({ isOpen, onClose }) {
             transition={{ duration: 0.24, ease: EASE_OUT }}
           >
             <div className={styles.header}>
-              <div>
-                <p className="caption" style={{ color: 'var(--text-secondary)' }}>Coming soon to Sekondi-Takoradi</p>
-                <h2 id="modal-title" className="heading-sm" style={{ marginTop: '2px' }}>Join the waitlist</h2>
+              <div className={styles.headerBrand}>
+                <img
+                  src="/images/brand/dashly-icon-mark.png"
+                  alt=""
+                  aria-hidden="true"
+                  className={styles.brandMark}
+                />
+                <div>
+                  <p className="caption" style={{ color: 'var(--text-secondary)' }}>Coming soon to Sekondi-Takoradi</p>
+                  <h2 id="modal-title" className="heading-sm" style={{ marginTop: '2px' }}>Join the waitlist</h2>
+                </div>
               </div>
               <button className={styles.closeBtn} onClick={onClose} aria-label="Close modal">
                 <CloseIcon />

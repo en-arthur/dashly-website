@@ -40,8 +40,12 @@ export default function Navbar() {
       <header className={`${styles.header} ${scrolled ? styles.scrolled : ''}`} role="banner">
         <div className={`container ${styles.inner}`}>
           {/* Wordmark */}
-          <Link href="/" className={styles.wordmark} onClick={closeMenu}>
-            Dashly
+          <Link href="/" className={styles.wordmark} onClick={closeMenu} aria-label="Dashly home">
+            <img
+              src="/images/brand/dashly-logo-horizontal-dark.png"
+              alt="Dashly"
+              className={styles.logoImg}
+            />
           </Link>
 
           {/* Desktop nav */}

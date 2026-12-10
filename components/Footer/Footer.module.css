@@ -14,11 +14,15 @@
   .inner { grid-template-columns: auto 1fr; }
 }
 
-.wordmark {
-  font-size: 20px;
-  font-weight: 700;
-  letter-spacing: -0.03em;
-  color: var(--text-primary);
+.logoLink {
+  display: inline-flex;
+  align-items: center;
+}
+
+.logoImg {
+  height: 26px;
+  width: auto;
+  display: block;
 }
 
 .links {

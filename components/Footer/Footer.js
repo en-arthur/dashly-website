@@ -8,8 +8,14 @@ export default function Footer() {
     <footer className={styles.footer} role="contentinfo">
       <div className={`container ${styles.inner}`}>
         <div className={styles.brand}>
-          <p className={styles.wordmark}>Dashly</p>
-          <p className="caption" style={{ color: 'var(--text-secondary)', marginTop: 'var(--sp-2)', maxWidth: '260px' }}>
+          <Link href="/" className={styles.logoLink} aria-label="Dashly home">
+            <img
+              src="/images/brand/dashly-logo-horizontal-dark.png"
+              alt="Dashly"
+              className={styles.logoImg}
+            />
+          </Link>
+          <p className="caption" style={{ color: 'var(--text-secondary)', marginTop: 'var(--sp-3)', maxWidth: '260px' }}>
             Fast, reliable deliveries in Sekondi-Takoradi, Ghana.
             Launching soon.
           </p>

@@ -41,7 +41,8 @@ export default function PhoneMockup() {
 
         {/* App header */}
         <rect x="12" y="52" width="296" height="52" fill="#FFFFFF" />
-        <text x="28" y="73" fill="#09090B" fontSize="14" fontWeight="700" fontFamily="system-ui">Dashly</text>
+        <image href="/images/brand/dashly-icon-mark.png" x="28" y="61" width="16" height="16" />
+        <text x="50" y="74" fill="#09090B" fontSize="14" fontWeight="700" fontFamily="system-ui">Dashly</text>
         <text x="28" y="92" fill="#71717A" fontSize="11" fontFamily="system-ui">Live tracking</text>
         {/* Rider avatar circle */}
         <circle cx="280" cy="78" r="18" fill="#F4F4F5" />
