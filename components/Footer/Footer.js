@@ -1,3 +1,4 @@
+import Link from 'next/link';
 import styles from './Footer.module.css';
 
 export default function Footer() {
@@ -17,16 +18,17 @@ export default function Footer() {
         <div className={styles.links}>
           <div className={styles.linkGroup}>
             <p className={styles.linkGroupTitle}>Company</p>
-            <a href="#how-it-works" className={styles.link}>How it works</a>
-            <a href="#business" className={styles.link}>For businesses</a>
-            <a href="#developers" className={styles.link}>Developers</a>
-            <a href="#faq" className={styles.link}>FAQ</a>
-            <a href="#coverage" className={styles.link}>Coverage</a>
+            <Link href="/about" className={styles.link}>About us</Link>
+            <Link href="/#how-it-works" className={styles.link}>How it works</Link>
+            <Link href="/#business" className={styles.link}>For businesses</Link>
+            <Link href="/#developers" className={styles.link}>Developers</Link>
+            <Link href="/#faq" className={styles.link}>FAQ</Link>
+            <Link href="/#coverage" className={styles.link}>Coverage</Link>
           </div>
           <div className={styles.linkGroup}>
             <p className={styles.linkGroupTitle}>Legal</p>
-            <a href="#" className={styles.link} aria-label="Terms of Service (coming soon)">Terms of Service</a>
-            <a href="#" className={styles.link} aria-label="Privacy Policy (coming soon)">Privacy Policy</a>
+            <Link href="/terms" className={styles.link}>Terms of Service</Link>
+            <Link href="/privacy" className={styles.link}>Privacy Policy</Link>
           </div>
           <div className={styles.linkGroup}>
             <p className={styles.linkGroupTitle}>Contact</p>

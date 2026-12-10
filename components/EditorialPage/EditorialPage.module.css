@@ -1,0 +1,140 @@
+.main {
+  padding-top: 64px;
+}
+
+.hero {
+  padding-top: var(--sp-16);
+  padding-bottom: var(--sp-12);
+  border-bottom: 1px solid var(--border-default);
+  background: var(--surface-subtle);
+}
+
+.heroInner {
+  max-width: 720px;
+}
+
+.backLink {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-2);
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--text-secondary);
+  margin-bottom: var(--sp-6);
+  transition: color 0.15s;
+}
+
+.backLink:hover {
+  color: var(--text-primary);
+}
+
+.title {
+  margin-top: var(--sp-4);
+}
+
+.lead {
+  color: var(--text-secondary);
+  margin-top: var(--sp-4);
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+.updated {
+  color: var(--text-tertiary);
+  margin-top: var(--sp-4);
+}
+
+.contentSection {
+  padding-block: var(--sp-12);
+}
+
+@media (min-width: 768px) {
+  .hero {
+    padding-top: var(--sp-20);
+    padding-bottom: var(--sp-16);
+  }
+
+  .contentSection {
+    padding-block: var(--sp-16);
+  }
+}
+
+.content {
+  max-width: 720px;
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-8);
+}
+
+.sectionBlock {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-3);
+}
+
+.sectionBlock + .sectionBlock {
+  padding-top: var(--sp-8);
+  border-top: 1px solid var(--border-default);
+}
+
+.sectionBody {
+  color: var(--text-secondary);
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-3);
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-2);
+  padding-left: var(--sp-5);
+  list-style: disc;
+  color: var(--text-secondary);
+}
+
+.list li::marker {
+  color: var(--text-tertiary);
+}
+
+.inlineLink {
+  color: var(--text-primary);
+  font-weight: 500;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.inlineLink:hover {
+  opacity: 0.75;
+}
+
+.ctaCard {
+  margin-top: var(--sp-4);
+  padding: var(--sp-6);
+  border-radius: var(--radius-lg);
+  background: var(--surface-subtle);
+  border: 1px solid var(--border-default);
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-4);
+}
+
+@media (min-width: 640px) {
+  .ctaCard {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+}
+
+.ctaText {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-1);
+}
+
+.ctaActions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-3);
+}

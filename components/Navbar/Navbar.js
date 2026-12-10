@@ -1,6 +1,7 @@
 'use client';
 
 import { useState, useEffect } from 'react';
+import Link from 'next/link';
 import { AnimatePresence, motion } from 'framer-motion';
 import styles from './Navbar.module.css';
 import WaitlistModal from '../WaitlistModal/WaitlistModal';
@@ -39,16 +40,16 @@ export default function Navbar() {
       <header className={`${styles.header} ${scrolled ? styles.scrolled : ''}`} role="banner">
         <div className={`container ${styles.inner}`}>
           {/* Wordmark */}
-          <a href="#hero" className={styles.wordmark} onClick={closeMenu}>
+          <Link href="/" className={styles.wordmark} onClick={closeMenu}>
             Dashly
-          </a>
+          </Link>
 
           {/* Desktop nav */}
           <nav className={styles.nav} aria-label="Primary navigation">
-            <a href="#how-it-works" className={styles.navLink}>How it works</a>
-            <a href="#business" className={styles.navLink}>Business</a>
-            <a href="#developers" className={styles.navLink}>Developers</a>
-            <a href="#faq" className={styles.navLink}>FAQ</a>
+            <Link href="/#how-it-works" className={styles.navLink}>How it works</Link>
+            <Link href="/#business" className={styles.navLink}>Business</Link>
+            <Link href="/#developers" className={styles.navLink}>Developers</Link>
+            <Link href="/#faq" className={styles.navLink}>FAQ</Link>
           </nav>
 
           {/* CTA */}
@@ -86,10 +87,10 @@ export default function Navbar() {
               style={{ overflow: 'hidden' }}
             >
               <nav className={styles.mobileNav} aria-label="Mobile navigation">
-                <a href="#how-it-works" className={styles.mobileNavLink} onClick={closeMenu}>How it works</a>
-                <a href="#business" className={styles.mobileNavLink} onClick={closeMenu}>Business</a>
-                <a href="#developers" className={styles.mobileNavLink} onClick={closeMenu}>Developers</a>
-                <a href="#faq" className={styles.mobileNavLink} onClick={closeMenu}>FAQ</a>
+                <Link href="/#how-it-works" className={styles.mobileNavLink} onClick={closeMenu}>How it works</Link>
+                <Link href="/#business" className={styles.mobileNavLink} onClick={closeMenu}>Business</Link>
+                <Link href="/#developers" className={styles.mobileNavLink} onClick={closeMenu}>Developers</Link>
+                <Link href="/#faq" className={styles.mobileNavLink} onClick={closeMenu}>FAQ</Link>
                 <button
                   className={`btn btn-primary ${styles.mobileCta}`}
                   onClick={() => { closeMenu(); setModalOpen(true); }}
