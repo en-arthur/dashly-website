@@ -24,7 +24,7 @@ const cities = [
     active: false,
   },
   {
-    name: 'More cities — TBA',
+    name: 'More cities (TBA)',
     detail: 'Request your city on the waitlist',
     status: 'Coming soon',
     active: false,
@@ -91,7 +91,7 @@ export default function Coverage({ id = 'coverage' }) {
               Starting in<br />Sekondi-Takoradi
             </h2>
             <p className={`body ${styles.sub}`}>
-              Dashly launches first in Sekondi-Takoradi — covering the city and
+              Dashly launches first in Sekondi-Takoradi, covering the city and
               surrounding neighbourhoods. More cities will follow.
             </p>
 

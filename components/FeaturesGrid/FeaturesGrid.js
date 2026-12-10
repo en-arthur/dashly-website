@@ -16,7 +16,7 @@ const features = [
   },
   {
     title: 'Delivery PIN confirmation',
-    desc: 'A 4-digit PIN is generated for each order. Delivery is only confirmed when the recipient enters it — no disputes.',
+    desc: 'A 4-digit PIN is generated for each order. Delivery is only confirmed when the recipient enters it, with no disputes.',
     icon: (
       <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
         <rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/>
@@ -25,7 +25,7 @@ const features = [
   },
   {
     title: 'Transparent pricing',
-    desc: 'Price is based on distance. You see a full breakdown — base fee, distance charge, any extras — before you pay.',
+    desc: 'Price is based on distance. You see a full breakdown (base fee, distance charge, and any extras) before you pay.',
     icon: (
       <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
         <line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/>
@@ -54,7 +54,7 @@ const features = [
   },
   {
     title: 'Landmark-based booking',
-    desc: 'No need for a precise address. Describe a well-known spot — a school, market, or junction — and we find it.',
+    desc: 'No need for a precise address. Describe a well-known spot like a school, market, or junction, and we find it.',
     icon: (
       <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
         <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/>
@@ -74,7 +74,7 @@ export default function FeaturesGrid() {
             Built to be reliable
           </h2>
           <p className="body" style={{ color: 'var(--text-secondary)', marginTop: 'var(--sp-3)', maxWidth: '480px' }}>
-            Every feature is there to solve a real problem — not just to look good.
+            Every feature is there to solve a real problem, not just to look good.
           </p>
         </FadeUp>
 

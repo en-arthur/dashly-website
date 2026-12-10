@@ -54,7 +54,7 @@ export default function Hero() {
           >
             Dashly delivers parcels, packages and food fast and reliably.
             Book in seconds, pay with MoMo or cash, track your rider live.
-            We&rsquo;re not live yet — be first to know when we are.
+            We&rsquo;re not live yet. Be first to know when we are.
           </motion.p>
 
           <motion.div className={styles.formWrap} variants={heroItem}>

@@ -8,7 +8,7 @@ import { EASE_OUT, FadeUp } from '../Motion/MotionPrimitives';
 const faqs = [
   {
     q: 'How does pricing work?',
-    a: 'Pricing is distance-based. You pay a base fee plus a charge per kilometre. Before you confirm any order, you will see the full price breakdown — base fee, distance charge, and any applicable extras. There are no hidden fees.',
+    a: 'Pricing is distance-based. You pay a base fee plus a charge per kilometre. Before you confirm any order, you will see the full price breakdown including the base fee, distance charge, and any applicable extras. There are no hidden fees.',
   },
   {
     q: 'Which payment methods are accepted?',
@@ -20,7 +20,7 @@ const faqs = [
   },
   {
     q: 'What can I send with Dashly?',
-    a: 'Most everyday parcels — documents, packaged food, clothing, small goods, and pharmacy items. We do not carry items that are illegal, dangerous, or that require special permits (such as firearms, flammable liquids, or controlled substances). If you are unsure, contact us before booking.',
+    a: 'Most everyday parcels, including documents, packaged food, clothing, small goods, and pharmacy items. We do not carry items that are illegal, dangerous, or that require special permits (such as firearms, flammable liquids, or controlled substances). If you are unsure, contact us before booking.',
   },
   {
     q: 'What happens if the recipient is unavailable?',

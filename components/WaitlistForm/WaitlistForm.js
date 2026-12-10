@@ -20,7 +20,7 @@ const AlertIcon = () => (
 function validatePhone(value) {
   const digits = value.replace(/\D/g, '');
   if (!digits) return 'Phone number is required.';
-  if (digits.length < 9 || digits.length > 15) return 'Enter a valid phone number (9–15 digits).';
+  if (digits.length < 9 || digits.length > 15) return 'Enter a valid phone number (9 to 15 digits).';
   return null;
 }
 

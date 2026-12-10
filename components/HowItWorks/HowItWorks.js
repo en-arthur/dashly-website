@@ -8,7 +8,7 @@ const steps = [
   {
     num: '01',
     title: 'Book',
-    desc: 'Enter a pickup and dropoff address. Use a pin on the map or describe a local landmark — whichever is easier.',
+    desc: 'Enter a pickup and dropoff address. Use a pin on the map or describe a local landmark, whichever is easier.',
     icon: (
       <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
         <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/>
@@ -51,7 +51,7 @@ export default function HowItWorks() {
             How it works
           </h2>
           <p className="body" style={{ color: 'var(--text-secondary)', marginTop: 'var(--sp-3)', maxWidth: '480px' }}>
-            Three steps from booking to delivery — no account required for your first order.
+            Three steps from booking to delivery, with no account required for your first order.
           </p>
         </FadeUp>
 

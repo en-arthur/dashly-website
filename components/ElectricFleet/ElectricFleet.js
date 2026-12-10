@@ -16,7 +16,7 @@ export default function ElectricFleet() {
               Electric bikes.<br />Employed riders.
             </h2>
             <p className="body" style={{ color: 'var(--text-on-dark-secondary)', marginTop: 'var(--sp-4)', maxWidth: '480px' }}>
-              Every Dashly rider is employed — not a freelancer. They ride electric bikes, so
+              Every Dashly rider is employed, not a freelancer. They ride electric bikes, so
               deliveries are quieter and more consistent in city traffic.
             </p>
             <p className="body" style={{ color: 'var(--text-on-dark-secondary)', marginTop: 'var(--sp-4)', maxWidth: '480px' }}>
