@@ -11,7 +11,7 @@ const sections = [
   {
     heading: 'Using Dashly',
     paragraphs: [
-      'Dashly is preparing to launch same day and scheduled delivery in Sekondi-Takoradi, Ghana. By joining our waitlist or booking a delivery once we go live, you agree to these terms.',
+      'Dashly is preparing to launch fast, on-demand and scheduled delivery in Sekondi-Takoradi, Ghana. By joining our waitlist or booking a delivery once we go live, you agree to these terms.',
       'Please give accurate phone numbers, pickup details, and dropoff directions so our riders can reach you without delays.',
     ],
   },

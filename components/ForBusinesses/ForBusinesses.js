@@ -109,7 +109,10 @@ export default function ForBusinesses() {
                     alt={u.imageAlt}
                     className={styles.cardImg}
                     style={{ objectPosition: u.imagePosition }}
+                    width={1200}
+                    height={800}
                     loading="lazy"
+                    decoding="async"
                   />
                 </div>
                 <div className={styles.cardBody}>

@@ -12,7 +12,7 @@ const faqs = [
   },
   {
     q: 'Which payment methods are accepted?',
-    a: 'You can pay with MTN Mobile Money (MoMo), Telecel Cash, or cash on pickup. No debit or credit card is required. Business accounts will have additional billing options.',
+    a: 'You can pay with MTN Mobile Money (MoMo), Telecel Cash, or cash on pickup. No debit or credit card is required.',
   },
   {
     q: 'What is a delivery PIN?',

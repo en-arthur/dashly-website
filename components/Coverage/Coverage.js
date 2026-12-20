@@ -11,24 +11,6 @@ const cities = [
     status: 'Active at launch',
     active: true,
   },
-  {
-    name: 'Accra',
-    detail: 'Phase 2 expansion',
-    status: 'Coming soon',
-    active: false,
-  },
-  {
-    name: 'Kumasi',
-    detail: 'Phase 2 expansion',
-    status: 'Coming soon',
-    active: false,
-  },
-  {
-    name: 'More cities (TBA)',
-    detail: 'Request your city on the waitlist',
-    status: 'Coming soon',
-    active: false,
-  },
 ];
 
 export default function Coverage({ id = 'coverage' }) {
