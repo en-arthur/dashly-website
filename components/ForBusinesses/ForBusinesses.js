@@ -79,10 +79,6 @@ export default function ForBusinesses() {
               dispatches parcels regularly. Multi-stop, scheduled pickups, and simple
               bulk booking, all in one place.
             </p>
-            <p className={`body ${styles.sublead}`}>
-              Business accounts and volume pricing are coming at launch.
-              Join the waitlist and tell us about your operation.
-            </p>
 
             <div className={styles.highlights} aria-label="Business account benefits">
               <div className={styles.highlightItem}>

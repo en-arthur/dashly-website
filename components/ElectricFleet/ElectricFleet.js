@@ -13,11 +13,11 @@ export default function ElectricFleet() {
               Our fleet
             </span>
             <h2 id="fleet-heading" className="heading-lg" style={{ marginTop: 'var(--sp-6)', color: 'var(--text-on-dark)' }}>
-              Electric bikes.<br />Employed riders.
+              Motorcycles.<br />Employed riders.
             </h2>
             <p className="body" style={{ color: 'var(--text-on-dark-secondary)', marginTop: 'var(--sp-4)', maxWidth: '480px' }}>
-              Every Dashly rider is employed, not a freelancer. They ride electric bikes, so
-              deliveries are quieter and more consistent in city traffic.
+              Every Dashly rider is employed, not a freelancer. They ride motorcycles, so
+              deliveries are faster and more consistent in city traffic.
             </p>
             <p className="body" style={{ color: 'var(--text-on-dark-secondary)', marginTop: 'var(--sp-4)', maxWidth: '480px' }}>
               Riders are trained, ID-verified and tracked throughout each delivery.
@@ -27,14 +27,14 @@ export default function ElectricFleet() {
             <div className={styles.photoCard}>
               <img
                 src="/images/fleet-rider.jpg"
-                alt="Trained delivery rider with helmet and bike ready for dispatch"
+                alt="Trained delivery rider with helmet and motorcycle ready for dispatch"
                 className={styles.photoImg}
                 loading="lazy"
               />
               <div className={styles.photoOverlay} aria-hidden="true" />
               <div className={styles.photoCaption}>
                 <span className={styles.photoDot} aria-hidden="true" />
-                <span>ID-verified riders · Electric fleet</span>
+                <span>ID-verified riders · Motorcycle fleet</span>
               </div>
             </div>
           </FadeUp>
@@ -46,9 +46,9 @@ export default function ElectricFleet() {
                   <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/>
                 </svg>
               </div>
-              <p className="label" style={{ color: 'var(--text-on-dark)', marginTop: 'var(--sp-3)' }}>Electric bikes</p>
+              <p className="label" style={{ color: 'var(--text-on-dark)', marginTop: 'var(--sp-3)' }}>Motorcycles</p>
               <p className="caption" style={{ color: 'var(--text-on-dark-secondary)', marginTop: 'var(--sp-1)' }}>
-                Quieter, cleaner, easier to manoeuvre in traffic.
+                Agile, reliable, and built to manoeuvre through traffic.
               </p>
             </StaggerItem>
 
