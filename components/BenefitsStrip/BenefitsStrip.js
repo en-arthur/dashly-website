@@ -10,8 +10,8 @@ const benefits = [
         <circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/>
       </svg>
     ),
-    title: 'Delivered in minutes',
-    desc: 'Book now and get it delivered within minutes.',
+    title: 'Minutes, not hours',
+    desc: 'Fast local delivery across town, with a live ETA before you book.',
   },
   {
     icon: (
