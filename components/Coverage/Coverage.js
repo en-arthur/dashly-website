@@ -8,7 +8,7 @@ const cities = [
   {
     name: 'Sekondi-Takoradi',
     detail: 'City centre & surrounding neighbourhoods',
-    status: 'Active at launch',
+    status: 'Active now',
     active: true,
   },
 ];
@@ -20,10 +20,10 @@ export default function Coverage({ id = 'coverage' }) {
         <div className={styles.inner}>
           <FadeUp className={styles.mapCard} aria-label="Coverage area indicator" role="img">
             <div className={styles.mapHeader}>
-              <span className={styles.mapHeaderTitle}>Launch zone</span>
+              <span className={styles.mapHeaderTitle}>Service zone</span>
               <span className={styles.liveTag}>
                 <span className={styles.liveDot} aria-hidden="true" />
-                Phase 1 · Western Region
+                Active &middot; Western Region
               </span>
             </div>
 
@@ -70,16 +70,16 @@ export default function Coverage({ id = 'coverage' }) {
           <FadeUp className={styles.text} delay={0.08}>
             <span className="chip chip-neutral">Coverage</span>
             <h2 id="coverage-heading" className={`heading-lg ${styles.heading}`}>
-              Starting in<br />Sekondi-Takoradi
+              Operating in<br />Sekondi-Takoradi
             </h2>
             <p className={`body ${styles.sub}`}>
-              Dashly launches first in Sekondi-Takoradi, covering the city and
-              surrounding neighbourhoods. More cities will follow.
+              Dashly operates across Sekondi-Takoradi and surrounding
+              neighbourhoods, with expansion to more cities in Ghana planned next.
             </p>
 
             <motion.ul
               className={styles.cityList}
-              aria-label="Launch cities"
+              aria-label="Active service areas"
               initial="hidden"
               whileInView="visible"
               viewport={VIEWPORT_ONCE}

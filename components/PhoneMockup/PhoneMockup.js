@@ -85,7 +85,7 @@ export default function PhoneMockup() {
         {/* ETA badge on map */}
         <rect x="176" y="118" width="118" height="36" rx="8" fill="#FFFFFF" stroke="#E4E4E7" strokeWidth="1" />
         <text x="186" y="133" fill="#71717A" fontSize="9" fontFamily="system-ui">Estimated arrival</text>
-        <text x="186" y="148" fill="#09090B" fontSize="12" fontWeight="700" fontFamily="system-ui">~[X] mins</text>
+        <text x="186" y="148" fill="#09090B" fontSize="12" fontWeight="700" fontFamily="system-ui">~18 mins</text>
 
         {/* Bottom panel */}
         <rect x="12" y="344" width="296" height="264" rx="0" fill="#FFFFFF" />
@@ -94,7 +94,7 @@ export default function PhoneMockup() {
         <rect x="24" y="356" width="272" height="80" rx="12" fill="#FAFAFA" />
         <text x="40" y="380" fill="#71717A" fontSize="10" fontFamily="system-ui">Rider</text>
         <text x="40" y="397" fill="#09090B" fontSize="13" fontWeight="600" fontFamily="system-ui">Kwame A.</text>
-        <text x="40" y="412" fill="#71717A" fontSize="10" fontFamily="system-ui">Electric bike · En route</text>
+        <text x="40" y="412" fill="#71717A" fontSize="10" fontFamily="system-ui">Motorcycle · En route</text>
         {/* Rider avatar mini */}
         <circle cx="264" cy="390" r="18" fill="#E4E4E7" />
         <circle cx="264" cy="385" r="7" fill="#A1A1AA" />

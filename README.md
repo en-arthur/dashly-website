@@ -1,13 +1,13 @@
-# Dashly — Next.js Landing Page
+# Dashly — Next.js Website
 
-Responsive, mobile-first waitlist landing page for **Dashly**, a delivery service launching in Sekondi-Takoradi, Ghana.
+Responsive, mobile-first production website for **Dashly**, a same-day and express motorcycle delivery service operating in Sekondi-Takoradi, Ghana.
 
 ## Stack
 
 - **Next.js 14** (App Router, static export)
 - **React 18**
+- **Framer Motion** — subtle scroll and UI transitions
 - **CSS Modules** — zero external CSS library
-- **Lucide-style SVG icons** inlined as components
 - **Inter** via Google Fonts (`next/font/google`)
 
 ## Project structure
@@ -15,26 +15,34 @@ Responsive, mobile-first waitlist landing page for **Dashly**, a delivery servic
 ```
 dashly/
 ├── app/
-│   ├── layout.js          # Root layout + metadata
+│   ├── layout.js          # Root layout + metadata + viewport
 │   ├── page.js            # Home page (all sections composed)
+│   ├── not-found.js       # Custom 404 page
+│   ├── about/page.js      # About Us page
+│   ├── terms/page.js      # Terms of Service page
+│   ├── privacy/page.js    # Privacy Policy page
 │   └── globals.css        # Design tokens + global utilities
 ├── components/
 │   ├── Navbar/            # Sticky nav with mobile drawer
-│   ├── Hero/              # Headline + waitlist form + phone mockup
+│   ├── Hero/              # Headline + delivery CTAs + phone mockup
 │   ├── BenefitsStrip/     # 4-benefit grid bar
 │   ├── HowItWorks/        # 3-step process
 │   ├── FeaturesGrid/      # 6-feature card grid
-│   ├── ElectricFleet/     # Dark feature section
+│   ├── ElectricFleet/     # Dark motorcycle fleet section
 │   ├── ForBusinesses/     # Business use-cases
-│   ├── Coverage/          # City coverage map + list
+│   ├── Developers/        # Dispatch REST API & webhooks showcase
+│   ├── Coverage/          # City coverage map + active zones
 │   ├── FAQ/               # Accordion FAQ
-│   ├── FinalCTA/          # Dark waitlist CTA
-│   ├── Footer/            # Footer with links + socials
-│   ├── WaitlistForm/      # Reusable phone waitlist form
-│   ├── WaitlistModal/     # Accessible modal wrapping WaitlistForm
+│   ├── FinalCTA/          # Dark booking & contact CTA
+│   ├── Footer/            # Footer with links + contact
+│   ├── BookingModal/      # Accessible delivery & business/API modal
+│   ├── EditorialPage/     # Shared shell for About, Terms, Privacy
+│   ├── Motion/            # Reduced-motion-aware Framer Motion helpers
 │   └── PhoneMockup/       # SVG phone illustration
 └── public/
-    └── robots.txt
+    ├── manifest.webmanifest
+    ├── robots.txt
+    └── sitemap.xml
 ```
 
 ## Getting started
@@ -56,7 +64,5 @@ Output is in `out/`.
 
 ## Notes
 
-- Waitlist form submissions are simulated with a 800ms delay. Connect to your API or a form service (e.g. Formspree, Loops, Mailchimp) in `WaitlistForm.js`.
-- Pricing, delivery time, and coverage claims are intentionally left as placeholders (`[X]`) where real data is not available.
 - Colour tokens and typography live in `app/globals.css` as CSS custom properties — change once, applies everywhere.
-- All sections are accessible: AA contrast, focus rings, `aria-*` labels, screen-reader-only text where needed.
+- All sections are accessible: AA contrast, focus rings, `aria-*` labels, and reduced-motion support.

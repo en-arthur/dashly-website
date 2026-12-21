@@ -3,7 +3,7 @@
 import { useState } from 'react';
 import { AnimatePresence, motion } from 'framer-motion';
 import styles from './Developers.module.css';
-import WaitlistModal from '../WaitlistModal/WaitlistModal';
+import BookingModal from '../BookingModal/BookingModal';
 import { EASE_OUT, FadeUp } from '../Motion/MotionPrimitives';
 
 const capabilities = [
@@ -82,7 +82,7 @@ const codeTabs = [
   "delivery_id": "del_01J9XK7M2Q",
   "status": "completed",
   "pin_verified": true,
-  "rider": { "name": "Kwame A.", "vehicle": "ebike" },
+  "rider": { "name": "Kwame A.", "vehicle": "motorcycle" },
   "confirmed_at": "2026-12-09T18:42:11Z"
 }`,
   },
@@ -117,7 +117,7 @@ export default function Developers() {
               </h2>
               <p className={`body ${styles.lead}`}>
                 Connect your online store, ordering platform, or POS directly to Dashly.
-                Generate instant quotes, dispatch electric-bike riders, and track every
+                Generate instant quotes, dispatch motorcycle riders, and track every
                 PIN-verified handoff via webhooks.
               </p>
 
@@ -141,10 +141,10 @@ export default function Developers() {
                   className="btn btn-primary btn-sm"
                   onClick={() => setModalOpen(true)}
                 >
-                  Request API early access
+                  Request API access
                 </button>
                 <a
-                  href="mailto:hello@dashly.com.gh?subject=Dashly%20API%20Early%20Access"
+                  href="mailto:hello@dashly.com.gh?subject=Dashly%20API%20Support"
                   className="btn btn-secondary btn-sm"
                 >
                   Talk to engineering
@@ -209,7 +209,11 @@ export default function Developers() {
         </div>
       </section>
 
-      <WaitlistModal isOpen={modalOpen} onClose={() => setModalOpen(false)} />
+      <BookingModal
+        isOpen={modalOpen}
+        onClose={() => setModalOpen(false)}
+        initialMode="business"
+      />
     </>
   );
 }

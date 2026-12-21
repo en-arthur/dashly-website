@@ -4,7 +4,7 @@ import { useState, useEffect } from 'react';
 import Link from 'next/link';
 import { AnimatePresence, motion } from 'framer-motion';
 import styles from './Navbar.module.css';
-import WaitlistModal from '../WaitlistModal/WaitlistModal';
+import BookingModal from '../BookingModal/BookingModal';
 import { EASE_OUT } from '../Motion/MotionPrimitives';
 
 const MenuIcon = () => (
@@ -61,7 +61,7 @@ export default function Navbar() {
             className={`btn btn-primary btn-sm ${styles.cta}`}
             onClick={() => setModalOpen(true)}
           >
-            Join the waitlist
+            Book a delivery
           </button>
 
           {/* Mobile hamburger */}
@@ -99,7 +99,7 @@ export default function Navbar() {
                   className={`btn btn-primary ${styles.mobileCta}`}
                   onClick={() => { closeMenu(); setModalOpen(true); }}
                 >
-                  Join the waitlist
+                  Book a delivery
                 </button>
               </nav>
             </motion.div>
@@ -107,7 +107,7 @@ export default function Navbar() {
         </AnimatePresence>
       </header>
 
-      <WaitlistModal isOpen={modalOpen} onClose={() => setModalOpen(false)} />
+      <BookingModal isOpen={modalOpen} onClose={() => setModalOpen(false)} />
     </>
   );
 }

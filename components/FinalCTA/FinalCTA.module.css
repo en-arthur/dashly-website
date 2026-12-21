@@ -23,9 +23,27 @@
 
 .text {}
 
-.formWrap {
+.ctaCard {
   background: var(--gray-900);
   border: 1px solid var(--gray-800);
   border-radius: var(--radius-lg);
   padding: var(--sp-6);
+}
+
+.ctaActions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-3);
+  margin-top: var(--sp-6);
+}
+
+.darkGhostBtn {
+  background: transparent;
+  color: var(--text-on-dark);
+  border: 1px solid var(--gray-700);
+}
+
+.darkGhostBtn:hover:not(:disabled) {
+  background: var(--gray-800);
+  border-color: var(--gray-500);
 }

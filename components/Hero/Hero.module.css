@@ -47,8 +47,10 @@
   margin-bottom: var(--sp-8);
 }
 
-.formWrap {
-  max-width: 520px;
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-3);
 }
 
 .mockupCol {

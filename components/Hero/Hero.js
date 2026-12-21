@@ -1,8 +1,10 @@
 'use client';
 
+import { useState } from 'react';
+import Link from 'next/link';
 import { motion } from 'framer-motion';
 import styles from './Hero.module.css';
-import WaitlistForm from '../WaitlistForm/WaitlistForm';
+import BookingModal from '../BookingModal/BookingModal';
 import PhoneMockup from '../PhoneMockup/PhoneMockup';
 import { EASE_OUT } from '../Motion/MotionPrimitives';
 
@@ -25,62 +27,77 @@ const heroItem = {
 };
 
 export default function Hero() {
+  const [modalOpen, setModalOpen] = useState(false);
+
   return (
-    <section id="hero" className={styles.hero} aria-labelledby="hero-headline">
-      <div className={`container ${styles.inner}`}>
-        {/* Text column */}
-        <motion.div
-          className={styles.text}
-          variants={heroContainer}
-          initial="hidden"
-          animate="visible"
-        >
-          <motion.div className={styles.badge} variants={heroItem}>
-            <span className="chip chip-active">Now taking signups</span>
+    <>
+      <section id="hero" className={styles.hero} aria-labelledby="hero-headline">
+        <div className={`container ${styles.inner}`}>
+          {/* Text column */}
+          <motion.div
+            className={styles.text}
+            variants={heroContainer}
+            initial="hidden"
+            animate="visible"
+          >
+            <motion.div className={styles.badge} variants={heroItem}>
+              <span className="chip chip-active">Live in Sekondi-Takoradi</span>
+            </motion.div>
+
+            <motion.h1
+              id="hero-headline"
+              className={`display ${styles.headline}`}
+              variants={heroItem}
+            >
+              Spot on,<br />every time.
+            </motion.h1>
+
+            <motion.p
+              className={`body ${styles.sub}`}
+              style={{ color: 'var(--text-secondary)' }}
+              variants={heroItem}
+            >
+              Dashly delivers parcels, packages and food across Sekondi-Takoradi
+              in minutes. Book in seconds, pay with MoMo or cash, and track your
+              rider live.
+            </motion.p>
+
+            <motion.div className={styles.actions} variants={heroItem}>
+              <button
+                type="button"
+                className="btn btn-primary"
+                onClick={() => setModalOpen(true)}
+              >
+                Book a delivery
+              </button>
+              <Link href="/#how-it-works" className="btn btn-secondary">
+                How it works
+              </Link>
+            </motion.div>
+
+            <motion.p
+              className="caption"
+              style={{ color: 'var(--text-tertiary)', marginTop: 'var(--sp-4)' }}
+              variants={heroItem}
+            >
+              Pay with MTN MoMo, Telecel Cash, or cash on pickup &middot; PIN-verified handoff
+            </motion.p>
           </motion.div>
 
-          <motion.h1
-            id="hero-headline"
-            className={`display ${styles.headline}`}
-            variants={heroItem}
+          {/* Mockup column */}
+          <motion.div
+            className={styles.mockupCol}
+            aria-hidden="true"
+            initial={{ opacity: 0, y: 24, scale: 0.97 }}
+            animate={{ opacity: 1, y: 0, scale: 1 }}
+            transition={{ duration: 0.65, delay: 0.15, ease: EASE_OUT }}
           >
-            Spot on,<br />every time.
-          </motion.h1>
-
-          <motion.p
-            className={`body ${styles.sub}`}
-            style={{ color: 'var(--text-secondary)' }}
-            variants={heroItem}
-          >
-            Dashly delivers parcels, packages and food fast and reliably.
-            Book in seconds, pay with MoMo or cash, track your rider live.
-            We&rsquo;re not live yet. Be first to know when we are.
-          </motion.p>
-
-          <motion.div className={styles.formWrap} variants={heroItem}>
-            <WaitlistForm id="hero-waitlist" />
+            <PhoneMockup />
           </motion.div>
+        </div>
+      </section>
 
-          <motion.p
-            className="caption"
-            style={{ color: 'var(--text-tertiary)', marginTop: 'var(--sp-3)' }}
-            variants={heroItem}
-          >
-            No spam. We&rsquo;ll only contact you at launch.
-          </motion.p>
-        </motion.div>
-
-        {/* Mockup column */}
-        <motion.div
-          className={styles.mockupCol}
-          aria-hidden="true"
-          initial={{ opacity: 0, y: 24, scale: 0.97 }}
-          animate={{ opacity: 1, y: 0, scale: 1 }}
-          transition={{ duration: 0.65, delay: 0.15, ease: EASE_OUT }}
-        >
-          <PhoneMockup />
-        </motion.div>
-      </div>
-    </section>
+      <BookingModal isOpen={modalOpen} onClose={() => setModalOpen(false)} />
+    </>
   );
 }

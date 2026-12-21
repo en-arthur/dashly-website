@@ -26,6 +26,10 @@ const faqs = [
     q: 'What happens if the recipient is unavailable?',
     a: 'The rider will wait a few minutes and attempt to call. If the recipient cannot be reached, the parcel is returned to the pickup address and you will be notified. A return fee may apply. You can also set an alternative contact when booking.',
   },
+  {
+    q: 'Can businesses book recurring or multi-stop deliveries?',
+    a: 'Yes. Retail shops, pharmacies, food vendors, and logistics hubs can schedule pickups, dispatch multi-stop routes in a single order, or integrate directly with our REST API and webhooks.',
+  },
 ];
 
 function FAQItem({ id, faq, isOpen, onToggle }) {
@@ -88,7 +92,7 @@ export default function FAQ() {
             <div className={styles.contactCard}>
               <p className={styles.contactTitle}>Still have a question?</p>
               <p className={styles.contactDesc}>
-                Reach out to our team before launch at{' '}
+                Reach out to our support team anytime at{' '}
                 <a href="mailto:hello@dashly.com.gh" className={styles.contactLink}>
                   hello@dashly.com.gh
                 </a>

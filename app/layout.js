@@ -8,10 +8,17 @@ const inter = Inter({
   display: 'swap',
 });
 
+export const viewport = {
+  width: 'device-width',
+  initialScale: 1,
+};
+
 export const metadata = {
+  metadataBase: new URL('https://dashly.com.gh'),
   title: 'Dashly | Same-Day & Express Delivery',
   description:
-    'Dashly is a delivery service launching in Sekondi-Takoradi, Ghana. Join the waitlist to be first when we go live.',
+    'Fast, reliable same-day and express motorcycle delivery in Sekondi-Takoradi, Ghana. Book in seconds, pay with MoMo or cash, and track your rider live.',
+  manifest: '/manifest.webmanifest',
   icons: {
     icon: [
       { url: '/favicon.ico', sizes: 'any' },
@@ -23,7 +30,9 @@ export const metadata = {
   openGraph: {
     title: 'Dashly | Same-Day & Express Delivery',
     description:
-      'Delivery service launching in Sekondi-Takoradi. Join the waitlist.',
+      'Same-day and express parcel, food, and business delivery across Sekondi-Takoradi, Ghana.',
+    url: '/',
+    siteName: 'Dashly',
     type: 'website',
     images: [
       {
@@ -34,16 +43,18 @@ export const metadata = {
       },
     ],
   },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Dashly | Same-Day & Express Delivery',
+    description:
+      'Same-day and express parcel, food, and business delivery across Sekondi-Takoradi, Ghana.',
+    images: ['/images/brand/dashly-logo-stacked-dark.jpg'],
+  },
 };
 
 export default function RootLayout({ children }) {
   return (
     <html lang="en" className={inter.variable}>
-      <head>
-        <meta name="viewport" content="width=device-width, initial-scale=1" />
-        <link rel="icon" href="/favicon.ico" sizes="any" />
-        <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
-      </head>
       <body>
         <MotionProvider>{children}</MotionProvider>
       </body>
