@@ -2,7 +2,7 @@ import EditorialPage from '../../components/EditorialPage/EditorialPage';
 import styles from '../../components/EditorialPage/EditorialPage.module.css';
 
 export const metadata = {
-  title: 'Privacy Policy | Dashly',
+  title: 'Privacy Policy | Dashly Delivery',
   description:
     'How Dashly collects, uses, shares, and protects your personal and delivery information in Ghana.',
 };

@@ -18,7 +18,7 @@ export default function FinalCTA() {
                 Ready when you are
               </span>
               <h2 id="cta-heading" className="heading-lg" style={{ color: 'var(--text-on-dark)', marginTop: 'var(--sp-6)' }}>
-                Ready to send a<br />delivery with Dashly?
+                Ready to send a parcel<br />or item with Dashly Delivery?
               </h2>
               <p className="body" style={{ color: 'var(--text-on-dark-secondary)', marginTop: 'var(--sp-4)', maxWidth: '440px' }}>
                 Book an express or scheduled motorcycle delivery across Sekondi-Takoradi,

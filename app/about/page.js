@@ -2,7 +2,7 @@ import EditorialPage from '../../components/EditorialPage/EditorialPage';
 import styles from '../../components/EditorialPage/EditorialPage.module.css';
 
 export const metadata = {
-  title: 'About Us | Dashly',
+  title: 'About Us | Dashly Delivery',
   description:
     'Learn how Dashly delivers across Sekondi-Takoradi with employed, ID-verified riders on motorcycles and transparent local pricing.',
 };

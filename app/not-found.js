@@ -3,7 +3,7 @@ import Navbar from '../components/Navbar/Navbar';
 import Footer from '../components/Footer/Footer';
 
 export const metadata = {
-  title: 'Page not found | Dashly',
+  title: 'Page not found | Dashly Delivery',
   description: 'The page you are looking for could not be found.',
 };
 

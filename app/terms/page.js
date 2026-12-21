@@ -2,7 +2,7 @@ import EditorialPage from '../../components/EditorialPage/EditorialPage';
 import styles from '../../components/EditorialPage/EditorialPage.module.css';
 
 export const metadata = {
-  title: 'Terms of Service | Dashly',
+  title: 'Terms of Service | Dashly Delivery',
   description:
     'Terms of Service governing same-day, scheduled, and business delivery services provided by Dashly in Ghana.',
 };
