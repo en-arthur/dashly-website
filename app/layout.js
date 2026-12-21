@@ -15,7 +15,7 @@ export const viewport = {
 
 export const metadata = {
   metadataBase: new URL('https://dashly.com.gh'),
-  title: 'Dashly Delivery | Same-Day & Express Delivery',
+  title: 'Dashly | Same-Day & Express Delivery',
   description:
     'Fast, reliable same-day and express motorcycle delivery in Sekondi-Takoradi, Ghana. Book in seconds, pay with MoMo or cash, and track your rider live.',
   manifest: '/manifest.webmanifest',
@@ -28,11 +28,11 @@ export const metadata = {
     apple: [{ url: '/apple-touch-icon.png', sizes: '180x180', type: 'image/png' }],
   },
   openGraph: {
-    title: 'Dashly Delivery | Same-Day & Express Delivery',
+    title: 'Dashly | Same-Day & Express Delivery',
     description:
       'Same-day and express parcel, food, and business delivery across Sekondi-Takoradi, Ghana.',
     url: '/',
-    siteName: 'Dashly Delivery',
+    siteName: 'Dashly',
     type: 'website',
     images: [
       {
@@ -45,7 +45,7 @@ export const metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Dashly Delivery | Same-Day & Express Delivery',
+    title: 'Dashly | Same-Day & Express Delivery',
     description:
       'Same-day and express parcel, food, and business delivery across Sekondi-Takoradi, Ghana.',
     images: ['/images/brand/dashly-logo-stacked-dark.jpg'],
